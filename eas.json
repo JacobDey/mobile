@@ -1,0 +1,36 @@
+{
+  "cli": {
+    "version": ">= 14.2.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_BASE_URL": "http://192.168.0.127:8080",
+        "EXPO_PUBLIC_POSTHOG_KEY": "phc_hVFbqONp103MmGqBaBtFDxIm2UBIKqBjzuZ2JbCgMEt",
+        "EXPO_PUBLIC_POSTHOG_HOST": "https://app.posthog.com"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_BASE_URL": "https://www.mobilecardgame.win/",
+        "EXPO_PUBLIC_POSTHOG_KEY": "phc_hVFbqONp103MmGqBaBtFDxIm2UBIKqBjzuZ2JbCgMEt",
+        "EXPO_PUBLIC_POSTHOG_HOST": "https://app.posthog.com"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_API_BASE_URL": "https://www.mobilecardgame.win/",
+        "EXPO_PUBLIC_POSTHOG_KEY": "phc_hVFbqONp103MmGqBaBtFDxIm2UBIKqBjzuZ2JbCgMEt",
+        "EXPO_PUBLIC_POSTHOG_HOST": "https://app.posthog.com"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
